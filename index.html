@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumina — Estética Avançada</title>
+  <meta name="description"
+    content="Tratamentos estéticos de alta precisão. Resultados reais com tecnologia de ponta." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Lumina — Estética Avançada" />
+  <meta property="og:description"
+    content="Protocolos de alta precisão com resultados naturais. Agende sua avaliação gratuita." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=1200&auto=format&fit=crop&q=80" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%230C1A2E'/><text x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='300' fill='%23C49A3C' text-anchor='middle'>L</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="main-nav" aria-label="Navegação principal">
+    <div class="nav-logo">LUMI<span>NA</span></div>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#tratamentos">Tratamentos</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="#agendar" class="nav-cta">Agendar</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Estética Avançada</div>
+      <h1 class="hero-title">
+        A versão mais<br>
+        <em>luminosa</em> de você<br>
+        começa aqui.
+      </h1>
+      <p class="hero-sub">
+        Protocolos de alta precisão desenvolvidos por especialistas. Resultados naturais, construídos para durar.
+      </p>
+      <div class="hero-actions">
+        <a href="#agendar" class="btn-primary">Avaliação gratuita</a>
+        <a href="#tratamentos" class="btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="8" cy="8" r="7" />
+            <line x1="8" y1="5" x2="8" y2="11" />
+            <polyline points="5.5,8.5 8,11 10.5,8.5" />
+          </svg>
+          Ver tratamentos
+        </a>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>Role para descobrir
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=900&auto=format&fit=crop&q=80"
+        alt="Tratamento estético Lumina" loading="eager" />
+      <div class="hero-image-overlay"></div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="trust">
+    <div class="trust-item reveal">
+      <div class="trust-icon">
+        <!-- Users icon -->
+        <svg viewBox="0 0 24 24">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+          <circle cx="9" cy="7" r="4" />
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+          <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+        </svg>
+      </div>
+      <div class="trust-num" data-target="2400" data-suffix="+">0+</div>
+      <div class="trust-label">Clientes atendidas</div>
+    </div>
+    <div class="trust-item reveal">
+      <div class="trust-icon">
+        <!-- Calendar icon -->
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+          <line x1="16" y1="2" x2="16" y2="6" />
+          <line x1="8" y1="2" x2="8" y2="6" />
+          <line x1="3" y1="10" x2="21" y2="10" />
+        </svg>
+      </div>
+      <div class="trust-num" data-target="8" data-suffix="">0</div>
+      <div class="trust-label">Anos de experiência</div>
+    </div>
+    <div class="trust-item reveal">
+      <div class="trust-icon">
+        <!-- Star icon -->
+        <svg viewBox="0 0 24 24">
+          <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+        </svg>
+      </div>
+      <div class="trust-num" data-target="97" data-suffix="%">0%</div>
+      <div class="trust-label">Taxa de satisfação</div>
+    </div>
+    <div class="trust-item reveal">
+      <div class="trust-icon">
+        <!-- Heart icon -->
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+        </svg>
+      </div>
+      <div class="trust-num" data-target="12" data-suffix="">0</div>
+      <div class="trust-label">Especialistas dedicados</div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro" id="sobre">
+    <div>
+      <div class="intro-label reveal">Nossa filosofia</div>
+      <h2 class="intro-title reveal">
+        Estética que respeita<br>
+        quem <em>você já é</em>.
+      </h2>
+      <p class="intro-body reveal">
+        Na Lumina, cada rosto tem uma linguagem própria. Os protocolos são construídos para realçar sua identidade — não
+        para moldá-la a um padrão.
+      </p>
+      <p class="intro-body reveal">
+        Combinamos tecnologia de última geração com escuta ativa genuína. O melhor resultado é aquele que você reconhece
+        como seu.
+      </p>
+    </div>
+    <div class="intro-image reveal">
+      <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=700&auto=format&fit=crop&q=80"
+        alt="Protocolo de tratamento Lumina" />
+      <div class="intro-caption">"Tecnologia a serviço da sua naturalidade."</div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="tratamentos">
+    <div class="sec-hdr">
+      <div>
+        <div class="sec-label">Tratamentos</div>
+        <h2 class="sec-title">O que oferecemos</h2>
+      </div>
+      <a href="#agendar" class="sec-link">Ver todos os protocolos →</a>
+    </div>
+    <div class="services-grid">
+      <a href="#agendar" class="svc-card reveal">
+        <div class="svc-num">01</div>
+        <div class="svc-name">Toxina Botulínica</div>
+        <p class="svc-desc">Suavização de linhas de expressão com aplicação ultra-precisa. Resultado natural e
+          duradouro, sem exageros.</p>
+        <span class="svc-tag">Facial</span>
+        <span class="svc-cta">Agendar →</span>
+      </a>
+      <a href="#agendar" class="svc-card reveal">
+        <div class="svc-num">02</div>
+        <div class="svc-name">Preenchimento Dérmico</div>
+        <p class="svc-desc">Restauração de volume e contorno facial com ácido hialurônico de alta densidade. Proporção.
+          Harmonia. Você.</p>
+        <span class="svc-tag">Harmonização</span>
+        <span class="svc-cta">Agendar →</span>
+      </a>
+      <a href="#agendar" class="svc-card reveal">
+        <div class="svc-num">03</div>
+        <div class="svc-name">Radiofrequência</div>
+        <p class="svc-desc">Estimulação profunda do colágeno com energia controlada. Firmeza visível sem cirurgia, sem
+          downtime.</p>
+        <span class="svc-tag">Corporal & Facial</span>
+        <span class="svc-cta">Agendar →</span>
+      </a>
+      <a href="#agendar" class="svc-card reveal">
+        <div class="svc-num">04</div>
+        <div class="svc-name">Limpeza de Pele Avançada</div>
+        <p class="svc-desc">Protocolo completo de purificação e nutrição. A base de toda pele saudável, independente da
+          idade.</p>
+        <span class="svc-tag">Essencial</span>
+        <span class="svc-cta">Agendar →</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="resultados">
+    <div class="test-hdr">
+      <div class="sec-label">Depoimentos</div>
+      <h2 class="sec-title">O que nossas clientes dizem</h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="test-text">"Cheguei com muito medo de ficar com cara de plástico. Saí me sentindo exatamente eu mesma
+          — só bem mais descansada. A diferença foi discreta e perfeita."</p>
+        <div class="test-author">
+          <span class="author-name">Fernanda Kroger</span>
+          <span class="author-meta">Cliente há 3 anos</span>
+        </div>
+      </div>
+      <div class="test-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="test-text">"A avaliação inicial foi a mais completa que já fiz. Me senti ouvida do início ao fim. O
+          resultado foi além do que eu esperava — e muito mais natural."</p>
+        <div class="test-author">
+          <span class="author-name">Mariana Wittmann</span>
+          <span class="author-meta">Arquiteta</span>
+        </div>
+      </div>
+      <div class="test-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="test-text">"Meu marido percebeu a diferença mas não soube dizer o que mudou. É exatamente o que eu
+          queria: parecer descansada, não 'feita'. Indico para todo mundo."</p>
+        <div class="test-author">
+          <span class="author-name">Cláudia Henrichs</span>
+          <span class="author-meta">Empresária</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final" id="agendar">
+    <div>
+      <h2 class="cta-title">
+        Pronta para<br>sua avaliação<br><em>gratuita?</em>
+      </h2>
+    </div>
+    <div>
+      <p class="cta-body">
+        Na sua primeira visita, nossa especialista analisa sua pele, entende seus objetivos e monta um protocolo
+        personalizado — sem compromisso. Em 45 minutos, você terá um plano de cuidados feito só para você.
+      </p>
+      <form class="cta-form" onsubmit="submitForm(event)">
+        <input type="text" name="nome" placeholder="Seu nome" required />
+        <input type="tel" name="whatsapp" placeholder="WhatsApp com DDD" required />
+        <input type="email" name="email" placeholder="E-mail (opcional)" />
+        <button type="submit">Quero minha avaliação gratuita →</button>
+      </form>
+      <p class="cta-privacy" style="margin-top:.75rem">Seus dados estão seguros. Sem spam.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">LUMI<span>NA</span></div>
+    <ul class="footer-links">
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">WhatsApp</a></li>
+      <li><a href="#">Localização</a></li>
+      <li><a href="#">Política de Privacidade</a></li>
+    </ul>
+    <span class="footer-copy">© 2026 Lumina Estética Avançada · Joinville, SC</span>
+  </footer>
+
+  <script>
+    // ── Hamburger Menu ──
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navLinks.classList.toggle('open');
+    });
+    // Close menu when clicking a link
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // ── Nav Scroll ──
+    const nav = document.getElementById('main-nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    // ── Reveal ──
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), i * 80);
+          revealObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    revealEls.forEach(el => revealObs.observe(el));
+
+    // ── Counter Animation ──
+    function animateCounter(el) {
+      const target = parseInt(el.dataset.target);
+      const suffix = el.dataset.suffix || '';
+      const duration = 1800;
+      const startTime = performance.now();
+
+      function update(currentTime) {
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = Math.round(eased * target);
+
+        el.innerHTML = current.toLocaleString('pt-BR') + suffix;
+
+        if (progress < 1) {
+          requestAnimationFrame(update);
+        }
+      }
+      requestAnimationFrame(update);
+    }
+
+    const trustNums = document.querySelectorAll('.trust-num[data-target]');
+    const counterObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          animateCounter(e.target);
+          counterObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    trustNums.forEach(el => counterObs.observe(el));
+
+    // ── Phone Mask ──
+    function applyPhoneMask(input) {
+      input.addEventListener('input', function () {
+        let v = this.value.replace(/\D/g, '');
+        if (v.length > 11) v = v.slice(0, 11);
+
+        if (v.length > 7) {
+          this.value = '(' + v.slice(0, 2) + ') ' + v.slice(2, 3) + ' ' + v.slice(3, 7) + '-' + v.slice(7);
+        } else if (v.length > 3) {
+          this.value = '(' + v.slice(0, 2) + ') ' + v.slice(2, 3) + ' ' + v.slice(3);
+        } else if (v.length > 2) {
+          this.value = '(' + v.slice(0, 2) + ') ' + v.slice(2);
+        } else if (v.length > 0) {
+          this.value = '(' + v;
+        }
+      });
+      input.addEventListener('keypress', function (e) {
+        if (!/\d/.test(e.key) && e.key !== 'Backspace' && e.key !== 'Delete' && e.key !== 'Tab') {
+          e.preventDefault();
+        }
+      });
+    }
+
+    // Apply mask to WhatsApp input
+    const whatsappInput = document.querySelector('input[name="whatsapp"]');
+    if (whatsappInput) applyPhoneMask(whatsappInput);
+
+    // ── Form Submit ──
+    function submitForm(e) {
+      e.preventDefault();
+      const whatsapp = e.target.querySelector('input[name="whatsapp"]');
+      const rawPhone = whatsapp.value.replace(/\D/g, '');
+
+      if (rawPhone.length < 11) {
+        whatsapp.style.borderColor = 'var(--gold)';
+        whatsapp.setAttribute('placeholder', 'Digite seu WhatsApp completo');
+        whatsapp.focus();
+        return;
+      }
+
+      const btn = e.target.querySelector('button');
+      btn.textContent = '✓ Agendamento solicitado!';
+      btn.style.cssText = 'background:#2D7A4F;color:#fff;cursor:default;font-size:.78rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:1.1rem;width:100%;border:none';
+      btn.disabled = true;
+
+      // Disable all inputs
+      e.target.querySelectorAll('input').forEach(input => {
+        input.disabled = true;
+        input.style.opacity = '.5';
+      });
+    }
+  </script>
+</body>
+
+</html>
